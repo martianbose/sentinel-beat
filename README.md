@@ -6,11 +6,7 @@ logging, and hard operational guardrails.
 
 ## Overview
 
-**sentinel-beat** is a spatial-zone early-warning and constrained co-dispatch prototype designed to
-translate noisy, multi-source operational telemetry into transparent, auditable,
-human-in-the-loop dispatch proposals. Rather than evaluating individuals, maintaining watchlists,
-or automating enforcement, it operates strictly at aggregated zone and beat levels while
-preserving telemetry uncertainty as explicit quality flags.
+sentinel-beat is a spatial-zone early-warning and constrained co-dispatch prototype designed to help law enforcement anticipate and prepare for emerging operational pressures, maintain security, and mitigate crime—supporting police and public-security coordinators with situational awareness and beat-level coverage balancing by translating noisy, multi-source telemetry into transparent, auditable, human-in-the-loop dispatch proposals. Rather than evaluating individuals, maintaining watchlists, or automating enforcement, it operates strictly at aggregated zone and beat levels while preserving telemetry uncertainty as explicit quality flags.
 
 ### How the Pipeline Works
 
